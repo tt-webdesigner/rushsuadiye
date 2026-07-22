@@ -1,0 +1,6 @@
+{
+  "name": "Rush Suadiye",
+  "description": "Rush Suadiye - Suadiye'nin kalbinde yer alan premium cafe ve restoran deneyimi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

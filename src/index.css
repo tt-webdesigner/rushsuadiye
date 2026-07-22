@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-primary-container: #ff7d71;
+  --color-tertiary: #252424;
+  --color-on-tertiary-fixed-variant: #474746;
+  --color-surface-dim: #e4d7d2;
+  --color-on-error: #ffffff;
+  --color-surface-tint: #af2f2a;
+  --color-background: #fff8f6;
+  --color-inverse-primary: #ffb4ab;
+  --color-on-error-container: #93000a;
+  --color-on-background: #201a17;
+  --color-surface-container-lowest: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-inverse-on-surface: #fbeee9;
+  --color-surface-container-high: #f3e6e0;
+  --color-on-primary-fixed: #410002;
+  --color-tertiary-fixed-dim: #c8c6c5;
+  --color-tertiary-container: #3a3a3a;
+  --color-outline-variant: #e0bfbb;
+  --color-on-secondary-container: #66645f;
+  --color-inverse-surface: #362f2c;
+  --color-error: #ba1a1a;
+  --color-outline: #8d706d;
+  --color-on-tertiary-container: #a5a4a3;
+  --color-on-secondary: #ffffff;
+  --color-surface-bright: #fff8f6;
+  --color-on-primary: #ffffff;
+  --color-surface-container-highest: #ede0db;
+  --color-primary-fixed: #ffdad6;
+  --color-secondary-fixed-dim: #cac6c0;
+  --color-secondary-container: #e6e2dc;
+  --color-surface-container: #f8ebe6;
+  --color-on-surface-variant: #59413e;
+  --color-primary-fixed-dim: #ffb4ab;
+  --color-surface-container-low: #fef1ec;
+  --color-tertiary-fixed: #e5e2e1;
+  --color-secondary-fixed: #e6e2dc;
+  --color-on-secondary-fixed-variant: #484642;
+  --color-secondary: #605e5a;
+  --color-surface-variant: #ede0db;
+  --color-primary-container: #7a030a;
+  --color-on-primary-fixed-variant: #8d1515;
+  --color-on-tertiary-fixed: #1c1b1b;
+  --color-on-tertiary: #ffffff;
+  --color-on-secondary-fixed: #1d1b18;
+  --color-primary: #520004;
+  --color-on-surface: #201a17;
+  --color-surface: #fff8f6;
+
+  --spacing-margin-desktop: 64px;
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1280px;
+  --spacing-base: 8px;
+  --spacing-margin-mobile: 20px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+}
+
+/* Material Symbols configuration */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbars for smooth scrolling category chips */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom shadows */
+.contact-shadow {
+  box-shadow: 0 4px 32px rgba(0,0,0,0.04);
+}
+
+/* Custom exact Typography Classes - Scaled up for better readability */
+.font-display-lg-mobile {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-display-lg-mobile {
+  font-size: 42px;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+.font-body-lg {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-body-lg {
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 400;
+}
+.font-headline-md {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-headline-md {
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+.font-label-caps {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-label-caps {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+.font-body-md {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-body-md {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+}
+.font-headline-sm {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-headline-sm {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+}
+.font-display-lg {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.text-display-lg {
+  font-size: 54px;
+  line-height: 62px;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
